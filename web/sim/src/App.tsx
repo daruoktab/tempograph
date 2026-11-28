@@ -229,10 +229,9 @@ export default function App() {
                 src={`${import.meta.env.BASE_URL}assets/logo.png`} 
                 alt="Tempograph Logo" 
                 style={{ 
-                  width: "140%", 
-                  height: "140%", 
+                  width: "82%", 
+                  height: "82%", 
                   objectFit: "contain",
-                  filter: "sepia(1) saturate(2.4) hue-rotate(-14deg) brightness(0.92)",
                 }} 
               />
             </div>
